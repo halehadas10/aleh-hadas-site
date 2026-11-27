@@ -1,8 +1,38 @@
 {
- "generated": "2026-11-26T12:39:39.671162+00:00",
+ "generated": "2026-11-27T12:26:49.243224+00:00",
  "showSpotifyUrl": "https://open.spotify.com/show/6t4UTEzvBWhBWbpb82krkd",
  "channelUrl": "https://www.youtube.com/channel/UCFkN6V5jTallY0UPD0Z4qMA",
  "lessons": [
+  {
+   "id": "tQmlSGxoH84",
+   "title": "שיעור פרשת וישלח | הרב חיים גוטסדינר | בית מדרש עלה הדס",
+   "topic": "הרב חיים גוטסדינר",
+   "rabbi": "",
+   "description": "",
+   "published": "2026-11-26T17:30:22+00:00",
+   "hebrewDate": "ט״ז בְּכִסְלֵו תשפ״ז",
+   "durationSec": 0,
+   "series": "שיעור שבועי",
+   "youtubeUrl": "https://www.youtube.com/watch?v=tQmlSGxoH84",
+   "spotifyUrl": "https://open.spotify.com/episode/1sWBTQVp1jU7Ho1kTNpeHf",
+   "onSpotify": true,
+   "thumbnail": "https://i.ytimg.com/vi/tQmlSGxoH84/hq720.jpg"
+  },
+  {
+   "id": "Dj6pCbdU238",
+   "title": "ם להכיר | בית מדרש ״עלה הדס״ מבית תורהנוער",
+   "topic": "בית מדרש ״עלה הדס״ מבית תורהנוער",
+   "rabbi": "",
+   "description": "",
+   "published": "2026-11-26T16:05:54+00:00",
+   "hebrewDate": "ט״ז בְּכִסְלֵו תשפ״ז",
+   "durationSec": 0,
+   "series": "מוצ״ש בבית מדרש",
+   "youtubeUrl": "https://www.youtube.com/watch?v=Dj6pCbdU238",
+   "spotifyUrl": null,
+   "onSpotify": false,
+   "thumbnail": "https://i.ytimg.com/vi/Dj6pCbdU238/hq720.jpg"
+  },
   {
    "id": "8RJG4VTgQAc",
    "title": "הרב חיים גוטסדינר | פרשת חיי שרה | בית מדרש ״עלה הדס״",
