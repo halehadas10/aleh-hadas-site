@@ -1,8 +1,38 @@
 {
- "generated": "2026-11-30T13:45:40.447953+00:00",
+ "generated": "2026-12-01T21:10:44.262110+00:00",
  "showSpotifyUrl": "https://open.spotify.com/show/6t4UTEzvBWhBWbpb82krkd",
  "channelUrl": "https://www.youtube.com/channel/UCFkN6V5jTallY0UPD0Z4qMA",
  "lessons": [
+  {
+   "id": "RyN_nZjrMoc",
+   "title": "שיעור פרשת וישב | הרב חיים גוטסדינר | בית מדרש עלה הדס",
+   "topic": "הרב חיים גוטסדינר",
+   "rabbi": "",
+   "description": "",
+   "published": "2026-11-30T23:48:01+00:00",
+   "hebrewDate": "כ׳ בְּכִסְלֵו תשפ״ז",
+   "durationSec": 0,
+   "series": "שיעור שבועי",
+   "youtubeUrl": "https://www.youtube.com/watch?v=RyN_nZjrMoc",
+   "spotifyUrl": "https://open.spotify.com/episode/1V6ZTAIXA3g3vR1P2t9A07",
+   "onSpotify": true,
+   "thumbnail": "https://i.ytimg.com/vi/RyN_nZjrMoc/hq720.jpg"
+  },
+  {
+   "id": "QxObw7LWfQs",
+   "title": "הלכה יומית | הלכות חנוכה",
+   "topic": "הלכות חנוכה",
+   "rabbi": "",
+   "description": "",
+   "published": "2026-11-30T18:35:25+00:00",
+   "hebrewDate": "כ׳ בְּכִסְלֵו תשפ״ז",
+   "durationSec": 0,
+   "series": "מוצ״ש בבית מדרש",
+   "youtubeUrl": "https://www.youtube.com/watch?v=QxObw7LWfQs",
+   "spotifyUrl": null,
+   "onSpotify": false,
+   "thumbnail": "https://i.ytimg.com/vi/QxObw7LWfQs/hq720.jpg"
+  },
   {
    "id": "tQmlSGxoH84",
    "title": "שיעור פרשת וישלח | הרב חיים גוטסדינר | בית מדרש עלה הדס",
