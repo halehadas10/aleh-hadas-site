@@ -1,8 +1,23 @@
 {
- "generated": "2026-12-03T02:24:10.355885+00:00",
+ "generated": "2026-12-04T04:21:38.331267+00:00",
  "showSpotifyUrl": "https://open.spotify.com/show/6t4UTEzvBWhBWbpb82krkd",
  "channelUrl": "https://www.youtube.com/channel/UCFkN6V5jTallY0UPD0Z4qMA",
  "lessons": [
+  {
+   "id": "QrMsEkDgZbQ",
+   "title": "הלכה יומית | הלכות חנוכה: הדלקה בבית הכנסת ובמקומות ציבוריים",
+   "topic": "הלכות חנוכה: הדלקה בבית הכנסת ובמקומות ציבוריים",
+   "rabbi": "",
+   "description": "",
+   "published": "2026-12-03T14:37:31+00:00",
+   "hebrewDate": "כ״ג בְּכִסְלֵו תשפ״ז",
+   "durationSec": 0,
+   "series": "מוצ״ש בבית מדרש",
+   "youtubeUrl": "https://www.youtube.com/watch?v=QrMsEkDgZbQ",
+   "spotifyUrl": null,
+   "onSpotify": false,
+   "thumbnail": "https://i.ytimg.com/vi/QrMsEkDgZbQ/hq720.jpg"
+  },
   {
    "id": "RyN_nZjrMoc",
    "title": "שיעור פרשת וישב | הרב חיים גוטסדינר | בית מדרש עלה הדס",
