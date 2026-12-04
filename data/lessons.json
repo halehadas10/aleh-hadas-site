@@ -11,12 +11,13 @@
    "description": "",
    "published": "2026-11-30T23:48:01+00:00",
    "hebrewDate": "כ׳ בְּכִסְלֵו תשפ״ז",
-   "durationSec": 0,
+   "durationSec": 2712,
    "series": "שיעור שבועי",
    "youtubeUrl": "https://www.youtube.com/watch?v=RyN_nZjrMoc",
    "spotifyUrl": "https://open.spotify.com/episode/1V6ZTAIXA3g3vR1P2t9A07",
    "onSpotify": true,
-   "thumbnail": "https://i.ytimg.com/vi/RyN_nZjrMoc/hq720.jpg"
+   "thumbnail": "https://i.ytimg.com/vi/RyN_nZjrMoc/hq720.jpg",
+   "audioUrl": "https://archive.org/download/aleh-hadas-vayeshev/RyN_nZjrMoc.mp3"
   },
   {
    "id": "tQmlSGxoH84",
@@ -31,7 +32,8 @@
    "youtubeUrl": "https://www.youtube.com/watch?v=tQmlSGxoH84",
    "spotifyUrl": "https://open.spotify.com/episode/1sWBTQVp1jU7Ho1kTNpeHf",
    "onSpotify": true,
-   "thumbnail": "https://i.ytimg.com/vi/tQmlSGxoH84/hq720.jpg"
+   "thumbnail": "https://i.ytimg.com/vi/tQmlSGxoH84/hq720.jpg",
+   "audioUrl": "https://archive.org/download/aleh-hadas-vayishlach/tQmlSGxoH84.mp3"
   },
   {
    "id": "8RJG4VTgQAc",
@@ -46,7 +48,8 @@
    "youtubeUrl": "https://www.youtube.com/watch?v=8RJG4VTgQAc",
    "spotifyUrl": "https://open.spotify.com/episode/1o3VRbaAa05uH1AO2XulH9",
    "onSpotify": true,
-   "thumbnail": "https://i.ytimg.com/vi/8RJG4VTgQAc/hq720.jpg"
+   "thumbnail": "https://i.ytimg.com/vi/8RJG4VTgQAc/hq720.jpg",
+   "audioUrl": "https://archive.org/download/aleh-hadas-chayei-sara/8RJG4VTgQAc.mp3"
   },
   {
    "id": "1VzgtPKZg5g",
