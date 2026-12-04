@@ -576,3 +576,7 @@ Executor: Avraham's side (this Instinct).
 - Scroll only: real elapsed time from first rendered frame;420ms maximum nominal duration and three visible advances before completion. Keeps no pre-frame teleport timer, cancellation, reduced-motion choice, title offsets and one layout correction.
 - Controlled250ms frame delay: prior4.58s/17positions vs candidate1.19s/4positions; normal0.73s vs0.56s including click overhead. Desktop/mobile section routes, direct-inner shell return, rapid retarget, wheel cancellation and reduced-motion checks pass.
 - YouTube traffic blocked during scroll tests. Root identity and private video candidate remain unpublished; no other behavior changes.
+
+## 2026-12-04 כלל קבוע (אברהם, 12:52-12:53)
+- בבית המדרש הוירטואלי אין שורטים: הוסרו 8 (QrMsEkDgZbQ, QxObw7LWfQs, Dj6pCbdU238, -VjURWUX7Wg, 5BkGNj9qihM, bed8kMOnp7M, qD88mWov0gE, 07Nql6fE9Ck). לא מעלים לשם שורטים; build_lessons.py בודק כל סרטון מול /shorts/ ודוחה שורטים.
+- כל שיעור שמועלה לבית המדרש חייב לעלות עם הנגן שלנו (audioUrl בארכיון Internet Archive) כברירת מחדל, לפני שהוא מפורסם באתר.
