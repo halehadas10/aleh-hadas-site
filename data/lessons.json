@@ -4,21 +4,6 @@
  "channelUrl": "https://www.youtube.com/channel/UCFkN6V5jTallY0UPD0Z4qMA",
  "lessons": [
   {
-   "id": "QrMsEkDgZbQ",
-   "title": "הלכה יומית | הלכות חנוכה: הדלקה בבית הכנסת ובמקומות ציבוריים",
-   "topic": "הלכות חנוכה: הדלקה בבית הכנסת ובמקומות ציבוריים",
-   "rabbi": "",
-   "description": "",
-   "published": "2026-12-03T14:37:31+00:00",
-   "hebrewDate": "כ״ג בְּכִסְלֵו תשפ״ז",
-   "durationSec": 0,
-   "series": "מוצ״ש בבית מדרש",
-   "youtubeUrl": "https://www.youtube.com/watch?v=QrMsEkDgZbQ",
-   "spotifyUrl": null,
-   "onSpotify": false,
-   "thumbnail": "https://i.ytimg.com/vi/QrMsEkDgZbQ/hq720.jpg"
-  },
-  {
    "id": "RyN_nZjrMoc",
    "title": "שיעור פרשת וישב | הרב חיים גוטסדינר | בית מדרש עלה הדס",
    "topic": "הרב חיים גוטסדינר",
@@ -32,21 +17,6 @@
    "spotifyUrl": "https://open.spotify.com/episode/1V6ZTAIXA3g3vR1P2t9A07",
    "onSpotify": true,
    "thumbnail": "https://i.ytimg.com/vi/RyN_nZjrMoc/hq720.jpg"
-  },
-  {
-   "id": "QxObw7LWfQs",
-   "title": "הלכה יומית | הלכות חנוכה",
-   "topic": "הלכות חנוכה",
-   "rabbi": "",
-   "description": "",
-   "published": "2026-11-30T18:35:25+00:00",
-   "hebrewDate": "כ׳ בְּכִסְלֵו תשפ״ז",
-   "durationSec": 0,
-   "series": "מוצ״ש בבית מדרש",
-   "youtubeUrl": "https://www.youtube.com/watch?v=QxObw7LWfQs",
-   "spotifyUrl": null,
-   "onSpotify": false,
-   "thumbnail": "https://i.ytimg.com/vi/QxObw7LWfQs/hq720.jpg"
   },
   {
    "id": "tQmlSGxoH84",
@@ -64,21 +34,6 @@
    "thumbnail": "https://i.ytimg.com/vi/tQmlSGxoH84/hq720.jpg"
   },
   {
-   "id": "Dj6pCbdU238",
-   "title": "ם להכיר | בית מדרש ״עלה הדס״ מבית תורהנוער",
-   "topic": "בית מדרש ״עלה הדס״ מבית תורהנוער",
-   "rabbi": "",
-   "description": "",
-   "published": "2026-11-26T16:05:54+00:00",
-   "hebrewDate": "ט״ז בְּכִסְלֵו תשפ״ז",
-   "durationSec": 0,
-   "series": "מוצ״ש בבית מדרש",
-   "youtubeUrl": "https://www.youtube.com/watch?v=Dj6pCbdU238",
-   "spotifyUrl": null,
-   "onSpotify": false,
-   "thumbnail": "https://i.ytimg.com/vi/Dj6pCbdU238/hq720.jpg"
-  },
-  {
    "id": "8RJG4VTgQAc",
    "title": "הרב חיים גוטסדינר | פרשת חיי שרה | בית מדרש ״עלה הדס״",
    "topic": "פרשת חיי שרה",
@@ -92,51 +47,6 @@
    "spotifyUrl": "https://open.spotify.com/episode/1o3VRbaAa05uH1AO2XulH9",
    "onSpotify": true,
    "thumbnail": "https://i.ytimg.com/vi/8RJG4VTgQAc/hq720.jpg"
-  },
-  {
-   "id": "-VjURWUX7Wg",
-   "title": "מדרגות הקדושה - לא מה שחשבתי | הרב ספי וייל | בית מדרש ״עלה הדס״",
-   "topic": "הרב ספי וייל",
-   "rabbi": "",
-   "description": "",
-   "published": "2026-10-29T15:00:37+00:00",
-   "hebrewDate": "י״ח בְּחֶשְׁוָן תשפ״ז",
-   "durationSec": 0,
-   "series": "מוצ״ש בבית מדרש",
-   "youtubeUrl": "https://www.youtube.com/watch?v=-VjURWUX7Wg",
-   "spotifyUrl": null,
-   "onSpotify": false,
-   "thumbnail": "https://i.ytimg.com/vi/-VjURWUX7Wg/hq720.jpg"
-  },
-  {
-   "id": "5BkGNj9qihM",
-   "title": "מעלתו של לוט | הרב ספי וייל | בית מדרש ״עלה הדס״",
-   "topic": "הרב ספי וייל",
-   "rabbi": "",
-   "description": "",
-   "published": "2026-10-26T15:00:31+00:00",
-   "hebrewDate": "ט״ו בְּחֶשְׁוָן תשפ״ז",
-   "durationSec": 0,
-   "series": "מוצ״ש בבית מדרש",
-   "youtubeUrl": "https://www.youtube.com/watch?v=5BkGNj9qihM",
-   "spotifyUrl": null,
-   "onSpotify": false,
-   "thumbnail": "https://i.ytimg.com/vi/5BkGNj9qihM/hq720.jpg"
-  },
-  {
-   "id": "bed8kMOnp7M",
-   "title": "לבחור באהבה | הרב ספי וייל | בית מדרש ״עלה הדס״",
-   "topic": "הרב ספי וייל",
-   "rabbi": "",
-   "description": "",
-   "published": "2026-10-25T20:24:00+00:00",
-   "hebrewDate": "י״ד בְּחֶשְׁוָן תשפ״ז",
-   "durationSec": 0,
-   "series": "מוצ״ש בבית מדרש",
-   "youtubeUrl": "https://www.youtube.com/watch?v=bed8kMOnp7M",
-   "spotifyUrl": null,
-   "onSpotify": false,
-   "thumbnail": "https://i.ytimg.com/vi/bed8kMOnp7M/hq720.jpg"
   },
   {
    "id": "1VzgtPKZg5g",
@@ -203,21 +113,6 @@
    "audioUrl": "https://archive.org/download/aleh-hadas-teshuva-torat-eretz/IgqKCfi8IRk.mp3"
   },
   {
-   "id": "qD88mWov0gE",
-   "title": "ראש השנה-יום ההולדת האישית שלי",
-   "topic": "ראש השנה-יום ההולדת האישית שלי",
-   "rabbi": "",
-   "description": "",
-   "published": "2026-09-11T11:37:54+00:00",
-   "hebrewDate": "כ״ט בֶּאֱלוּל תשפ״ו",
-   "durationSec": 0,
-   "series": "מוצ״ש בבית מדרש",
-   "youtubeUrl": "https://www.youtube.com/watch?v=qD88mWov0gE",
-   "spotifyUrl": null,
-   "onSpotify": false,
-   "thumbnail": "https://i.ytimg.com/vi/qD88mWov0gE/hq720.jpg"
-  },
-  {
    "id": "8vlaiMidtHg",
    "title": "הרב חיים גוטסדינר | פרשת כי תבוא | בית מדרש \"עלה הדס\"",
    "topic": "פרשת כי תבוא",
@@ -264,21 +159,6 @@
    "onSpotify": true,
    "thumbnail": "https://i.ytimg.com/vi/en2V-9ulj7I/hq720.jpg",
    "audioUrl": "https://archive.org/download/aleh-hadas-teshuva-meahava/en2V-9ulj7I.mp3"
-  },
-  {
-   "id": "07Nql6fE9Ck",
-   "title": "סיכום חודשי🙌",
-   "topic": "סיכום חודשי🙌",
-   "rabbi": "",
-   "description": "",
-   "published": "2026-08-14T15:00:26+00:00",
-   "hebrewDate": "א׳ בֶּאֱלוּל תשפ״ו",
-   "durationSec": 0,
-   "series": "מוצ״ש בבית מדרש",
-   "youtubeUrl": "https://www.youtube.com/watch?v=07Nql6fE9Ck",
-   "spotifyUrl": null,
-   "onSpotify": false,
-   "thumbnail": "https://i.ytimg.com/vi/07Nql6fE9Ck/hq720.jpg"
   },
   {
    "id": "_ZnDbs7bRHM",
