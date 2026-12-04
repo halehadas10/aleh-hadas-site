@@ -248,7 +248,7 @@ def main():
         #  c) <=3min videos are checked against YouTube's own Shorts player
         #     (/shorts/<id> returns 200 only for real Shorts); short FULL
         #     lessons pass the check and stay in the list.
-        EXCLUDE_IDS = {"Dqp7iOoyEQA", "mK85KXUHtSM", "66qw88EqjI8"}
+        EXCLUDE_IDS = {"Dqp7iOoyEQA", "mK85KXUHtSM", "66qw88EqjI8", "QrMsEkDgZbQ", "QxObw7LWfQs", "Dj6pCbdU238", "-VjURWUX7Wg", "5BkGNj9qihM", "bed8kMOnp7M", "qD88mWov0gE", "07Nql6fE9Ck"}
         class _NoRedirect(urllib.request.HTTPRedirectHandler):
             def redirect_request(self, *a, **k):
                 return None
@@ -264,7 +264,7 @@ def main():
                 return False  # undetermined -> keep the lesson, flagged in log
         if vid in EXCLUDE_IDS or 'תדמית' in title:
             print("skip promo (explicit):", vid, title); continue
-        if dur and dur <= 180:
+        if True:  # 04.12: check EVERY video (duration is often 0/unknown for Shorts)
             if is_short(vid):
                 print("skip short (verified via /shorts/):", vid, title, dur); continue
             else:
