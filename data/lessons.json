@@ -1,8 +1,23 @@
 {
- "generated": "2026-12-10T18:18:01.841327+00:00",
+ "generated": "2026-12-11T19:39:38.360025+00:00",
  "showSpotifyUrl": "https://open.spotify.com/show/6t4UTEzvBWhBWbpb82krkd",
  "channelUrl": "https://www.youtube.com/channel/UCFkN6V5jTallY0UPD0Z4qMA",
  "lessons": [
+  {
+   "id": "z0vKt9jNL6Y",
+   "title": "שיחה על החייל נתי איתן ז\"ל מפי אימו טלי איתן | בית מדרש עלה הדס",
+   "topic": "בית מדרש עלה הדס",
+   "rabbi": "",
+   "description": "",
+   "published": "2026-12-11T11:56:39+00:00",
+   "hebrewDate": "א׳ בְּטֵבֵת תשפ״ז",
+   "durationSec": 0,
+   "series": "מוצ״ש בבית מדרש",
+   "youtubeUrl": "https://www.youtube.com/watch?v=z0vKt9jNL6Y",
+   "spotifyUrl": "https://open.spotify.com/episode/0SZjW7zulXo0n6cAj0alIY",
+   "onSpotify": true,
+   "thumbnail": "https://i.ytimg.com/vi/z0vKt9jNL6Y/hq720.jpg"
+  },
   {
    "id": "OAenqVeiG7E",
    "title": "האם אנחנו ראויים להיות מכבים? | הרב דוד סתיו | בית מדרש עלה הדס",
