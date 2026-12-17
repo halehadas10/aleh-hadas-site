@@ -1,8 +1,23 @@
 {
- "generated": "2026-12-16T14:27:05.282388+00:00",
+ "generated": "2026-12-17T09:55:30.283177+00:00",
  "showSpotifyUrl": "https://open.spotify.com/show/6t4UTEzvBWhBWbpb82krkd",
  "channelUrl": "https://www.youtube.com/channel/UCFkN6V5jTallY0UPD0Z4qMA",
  "lessons": [
+  {
+   "id": "EqE1gAmEGc8",
+   "title": "שיעור פרשת ויגש | הרב חיים גוטסדינר | בית מדרש עלה הדס",
+   "topic": "הרב חיים גוטסדינר",
+   "rabbi": "",
+   "description": "",
+   "published": "2026-12-17T09:41:04+00:00",
+   "hebrewDate": "ז׳ בְּטֵבֵת תשפ״ז",
+   "durationSec": 0,
+   "series": "שיעור שבועי",
+   "youtubeUrl": "https://www.youtube.com/watch?v=EqE1gAmEGc8",
+   "spotifyUrl": "https://open.spotify.com/episode/0iJTMSkxq8kqqouckm5oLf",
+   "onSpotify": true,
+   "thumbnail": "https://i.ytimg.com/vi/EqE1gAmEGc8/hq720.jpg"
+  },
   {
    "id": "z0vKt9jNL6Y",
    "title": "שיחה על החייל נתי איתן ז\"ל מפי אימו טלי איתן | בית מדרש עלה הדס",
